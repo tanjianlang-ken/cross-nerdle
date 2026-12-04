@@ -88,15 +88,11 @@ and filtered into the bitset index, so **the program will not run without it**.
 ## Implementation notes and trade-offs
 
 - `expressionFilter[11][11][15]` is an array of `std::bitset<1403561>`
-  (roughly 320 MB of `.bss`). It buys O(1) candidate lookups; the executable
+  (roughly 320 MB). It buys O(1) candidate lookups; the executable
   itself stays small because the table is zero-initialised at load time.
 - Puzzle generation retries until a grid is uniquely solvable, so generation
   time grows noticeably with difficulty.
 - The number of legal equations grows fast with length, which is why the
   generator is pruned during construction instead of enumerating blindly.
 
----
 
-## License
-
-Coursework code, 2025 — shared for reference and demonstration.
