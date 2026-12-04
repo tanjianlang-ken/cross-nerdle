@@ -1,0 +1,15 @@
+# ---- Build output ----
+*.exe
+*.o
+*.obj
+
+# ---- Files rewritten by the program at runtime ----
+LOG.txt
+puzzle.txt
+setting.txt
+
+# ---- Editor / OS noise ----
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db
